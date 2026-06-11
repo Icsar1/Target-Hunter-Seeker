@@ -1,0 +1,35 @@
+{
+  "minus_words": [
+    "купить",
+    "продам",
+    "продажа",
+    "скачать",
+    "бесплатно",
+    "реклама",
+    "спам",
+    "бот",
+    "администратор",
+    "модератор",
+    "заработок",
+    "деньги",
+    "ссылка",
+    "сайт",
+    "курс",
+    "обучение",
+    "тур",
+    "отель",
+    "авиа",
+    "билет"
+  ],
+  "min_group_size": 100,
+  "max_group_size": 50000,
+  "min_last_post_days": 7,
+  "analysis_output_count": 10000,
+  "pause_between_requests": 1.0,
+  "competitor_analysis_settings": {
+    "num_competitors": 5,
+    "min_group_size": 100,
+    "max_group_size": 50000,
+    "output_limit": 10000
+  }
+}
